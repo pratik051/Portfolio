@@ -2,6 +2,7 @@ services:
   - type: web
     name: pratik051-3d-portfolio
     runtime: static
+    branch: 3d-portfolio
     buildCommand: npm install && npm run build
     staticPublishPath: ./dist
     headers:
